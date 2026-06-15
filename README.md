@@ -60,7 +60,16 @@ Requirements
 
 --- 
 
-Warning: Version-Specific Encryption Files encrypted using different versions of the Adda application can only be decrypted with the exact version they were encrypted with. There is no guarantee that any other versionâ€”whether older or newerâ€”will be able to successfully decrypt your files. This is due to protocol-level security updates implemented in each version to ensure the highest level of protection. As a result, backward or forward compatibility for decryption is not supported. To avoid data loss, always remember which version of Adda was used to encrypt your files, and keep that version accessible for decryption.
+Warning: 
+1.Version-Specific Encryption Files encrypted using different versions of the Adda application can only be decrypted with the exact version they were encrypted with. There is no guarantee that any other versionâ€”whether older or newerâ€”will be able to successfully decrypt your files. This is due to protocol-level security updates implemented in each version to ensure the highest level of protection. As a result, backward or forward compatibility for decryption is not supported. To avoid data loss, always remember which version of Adda was used to encrypt your files, and keep that version accessible for decryption.
+
+2.While you can use a video as a key to encrypt and decrypt files, we recommend a more reliable approach:
+
+After encryption, always use the generated key file (Key.bin) for decryption — not the video.
+
+Why? Different devices use different hardware accelerators for video decoding, which can interfere with the decryption process.
+
+For consistent, error-free results — stick with Key.bin.
 
 ---
 
